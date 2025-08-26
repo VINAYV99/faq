@@ -1,0 +1,40 @@
+.indexdiv{
+    display: flex;
+    background-color: lightblue;
+    flex-direction: column;
+    height: fit-content;
+    padding: 10px;
+    
+
+}
+
+
+button{
+    width: 10%;
+    height: 30px;
+    background-color: tomato;
+}
+input{
+    height: 50px;
+    width: 80%;
+    font-size: larger;
+    border-radius: 5px;
+}
+
+
+p{
+    font-size: 24px;
+    color:black
+}
+
+.red{
+    color: red;
+}
+
+.orange{
+    color: orange;
+}
+
+.green{
+    color: lime;
+}
